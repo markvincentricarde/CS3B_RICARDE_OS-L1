@@ -1,0 +1,167 @@
+Microsoft Windows [Version 10.0.19045.6093]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\pc>cd Downloads
+
+C:\Users\pc\Downloads>md OS-L1
+
+C:\Users\pc\Downloads>cd OS-L1
+
+C:\Users\pc\Downloads\OS-L1>md "Operating System","Network","Software Engineering"
+
+C:\Users\pc\Downloads\OS-L1>cd Network
+
+C:\Users\pc\Downloads\OS-L1\Network>md Topics
+
+C:\Users\pc\Downloads\OS-L1\Network>md Students
+
+C:\Users\pc\Downloads\OS-L1\Network>md Instructor
+
+C:\Users\pc\Downloads\OS-L1\Network>cd..
+
+C:\Users\pc\Downloads\OS-L1>cd Operating Sytsem
+The system cannot find the path specified.
+
+C:\Users\pc\Downloads\OS-L1>cd Operating System
+
+C:\Users\pc\Downloads\OS-L1\Operating System>md "Topics","Students","Instructor"
+
+C:\Users\pc\Downloads\OS-L1\Operating System>dir
+
+C:\Users\pc\Downloads\OS-L1\Operating System>cd..
+
+C:\Users\pc\Downloads\OS-L1>cd Software Engineering
+
+C:\Users\pc\Downloads\OS-L1\Software Engineering>md "Topics","Students","Instructor"
+
+C:\Users\pc\Downloads\OS-L1\Software Engineering>dir
+
+C:\Users\pc\Downloads\OS-L1\Software Engineering>md Ch1,Ch2,Ch3,Ch4,Ch5
+
+C:\Users\pc\Downloads\OS-L1\Software Engineering>rd Ch1,Ch2,Ch3,Ch4,Ch5
+
+C:\Users\pc\Downloads\OS-L1\Software Engineering>cd Topics
+
+C:\Users\pc\Downloads\OS-L1\Software Engineering\Topics>md Ch1,Ch2,Ch3,Ch4,Ch5
+
+C:\Users\pc\Downloads\OS-L1\Software Engineering\Topics>cd..
+
+C:\Users\pc\Downloads\OS-L1\Software Engineering>cd..
+
+C:\Users\pc\Downloads\OS-L1>cd Operating System
+
+C:\Users\pc\Downloads\OS-L1\Operating System>cd Topics
+
+C:\Users\pc\Downloads\OS-L1\Operating System\Topics>md Ch1,Ch2,Ch3,Ch4,Ch5
+
+C:\Users\pc\Downloads\OS-L1\Operating System\Topics>cd..
+
+C:\Users\pc\Downloads\OS-L1\Operating System>cd..
+
+C:\Users\pc\Downloads\OS-L1>cd Network
+
+C:\Users\pc\Downloads\OS-L1\Network>cd Topics
+
+C:\Users\pc\Downloads\OS-L1\Network\Topics>md Ch1,Ch2,Ch3,Ch4,Ch5
+
+C:\Users\pc\Downloads\OS-L1\Network\Topics>cd..
+
+C:\Users\pc\Downloads\OS-L1\Network>cd..
+
+C:\Users\pc\Downloads\OS-L1>cd Operating System
+
+C:\Users\pc\Downloads\OS-L1\Operating System>cd Students
+
+C:\Users\pc\Downloads\OS-L1\Operating System\Students>md Allysa,Avril,Aeron,Joshua,Hilary,Angelo,Reo,Glenda,Kiko,Leon
+
+C:\Users\pc\Downloads\OS-L1\Operating System\Students>
+C:\Users\pc\Downloads\OS-L1\Operating System\Students>move "Operating System"\students\Avril Networks\Students
+The system cannot find the path specified.
+
+C:\Users\pc\Downloads\OS-L1\Operating System\Students>cd..
+
+C:\Users\pc\Downloads\OS-L1\Operating System>cd..
+
+C:\Users\pc\Downloads\OS-L1>move "Operating System"\students\Avril Networks\Students
+The system cannot find the path specified.
+        0 dir(s) moved.
+
+C:\Users\pc\Downloads\OS-L1>move "Operating System"\students\Avril Network\Students
+        1 dir(s) moved.
+
+C:\Users\pc\Downloads\OS-L1>move "Operating System"\students\Kiko Network\Students
+        1 dir(s) moved.
+
+C:\Users\pc\Downloads\OS-L1>move "Operating System"\students\Leon Network\Students
+        1 dir(s) moved.
+
+C:\Users\pc\Downloads\OS-L1>move "Operating System"\students\Aeron Software Engineering\Students
+The syntax of the command is incorrect.
+
+C:\Users\pc\Downloads\OS-L1>move "Operating System"\students\Aeron "Software Engineering"\Students
+        1 dir(s) moved.
+
+C:\Users\pc\Downloads\OS-L1>move "Operating System"\students\Hilary "Software Engineering"\Students
+        1 dir(s) moved.
+
+C:\Users\pc\Downloads\OS-L1>move "Operating System"\students\Angelo "Software Engineering"\Students
+        1 dir(s) moved.
+
+C:\Users\pc\Downloads\OS-L1>cd "Operating System"\Instructor
+
+C:\Users\pc\Downloads\OS-L1\Operating System\Instructor>md "CO PASCUA"
+
+C:\Users\pc\Downloads\OS-L1\Operating System\Instructor>xcopy "Operating System"\Instructor Networks\Instructor
+File not found - Instructor
+0 File(s) copied
+
+C:\Users\pc\Downloads\OS-L1\Operating System\Instructor>xcopy "Operating System"\Instructor Network\Instructor
+File not found - Instructor
+0 File(s) copied
+
+C:\Users\pc\Downloads\OS-L1\Operating System\Instructor>cd..
+
+C:\Users\pc\Downloads\OS-L1\Operating System>cd..
+
+C:\Users\pc\Downloads\OS-L1>xcopy "Operating System"\Instructor Network\Instructor
+0 File(s) copied
+
+C:\Users\pc\Downloads\OS-L1>xcopy "Operating System"\Instructor\"CO PASCUA" Network\Instructor
+0 File(s) copied
+
+C:\Users\pc\Downloads\OS-L1>xcopy "Operating System"\Instructor\"CO PASCUA" Network\Instructor /E
+0 File(s) copied
+
+C:\Users\pc\Downloads\OS-L1>xcopy "Operating System"\Instructor Network\Instructor /E
+0 File(s) copied
+
+C:\Users\pc\Downloads\OS-L1>xcopy "Operating System"\Instructor Software Engineering\Instructor /E
+Invalid number of parameters
+
+C:\Users\pc\Downloads\OS-L1>xcopy "Operating System"\Instructor "Software Engineering"\Instructor /E
+0 File(s) copied
+
+C:\Users\pc\Downloads\OS-L1>cd Network\Instructor
+
+C:\Users\pc\Downloads\OS-L1\Network\Instructor>REN CO
+The syntax of the command is incorrect.
+
+C:\Users\pc\Downloads\OS-L1\Network\Instructor>REN "CO PASCUA" RHP CABATIC
+The syntax of the command is incorrect.
+
+C:\Users\pc\Downloads\OS-L1\Network\Instructor>cd..
+
+C:\Users\pc\Downloads\OS-L1\Network>cd..
+
+C:\Users\pc\Downloads\OS-L1>REN Network\Instructor\"CO PASCUA" RHP CABATIC
+The syntax of the command is incorrect.
+
+C:\Users\pc\Downloads\OS-L1>REN Network\Instructor\"CO PASCUA" "RHP CABATIC"
+
+C:\Users\pc\Downloads\OS-L1>REN Network\Instructor\"CO PASCUA" "HE VALDEZ"
+The system cannot find the file specified.
+
+C:\Users\pc\Downloads\OS-L1>REN "Software Engineering"\Instructor\"CO PASCUA" "HE VALDEZ"
+
+C:\Users\pc\Downloads\OS-L1>
+
